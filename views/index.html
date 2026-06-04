@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Cloud App</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background: #eaf4ff;
+        }
+
+        header{
+            background:#0d6efd;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            background:#003d82;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:15px;
+            font-weight:bold;
+        }
+
+        .contenedor{
+            width:80%;
+            margin:auto;
+            margin-top:30px;
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 0 15px rgba(0,0,0,0.2);
+        }
+
+        img{
+            width:250px;
+            border-radius:10px;
+            margin:20px 0;
+        }
+
+        h2{
+            color:#0d6efd;
+            margin-bottom:10px;
+        }
+
+        table{
+            width:100%;
+            border-collapse: collapse;
+            margin-top:20px;
+        }
+
+        table, th, td{
+            border:1px solid #ccc;
+        }
+
+        th{
+            background:#0d6efd;
+            color:white;
+        }
+
+        th, td{
+            padding:12px;
+            text-align:center;
+        }
+
+        form{
+            margin-top:20px;
+        }
+
+        input{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+        }
+
+        button{
+            background:#0d6efd;
+            color:white;
+            border:none;
+            padding:12px 20px;
+            cursor:pointer;
+            border-radius:8px;
+        }
+
+        footer{
+            text-align:center;
+            margin-top:30px;
+            padding:20px;
+            background:#003d82;
+            color:white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>☁️ Plataforma Cloud de Estudiantes</h1>
+        <p>Aplicación alojada en la nube con Node.js y Render</p>
+    </header>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Estudiantes</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <div class="contenedor">
+
+        <h2>Bienvenido</h2>
+
+        <p>
+            Esta aplicación fue desarrollada para demostrar
+            el despliegue de aplicaciones en la nube.
+        </p>
+
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800"
+        alt="Cloud Computing">
+
+        <h2>Información del estudiante</h2>
+
+        <table>
+            <tr>
+                <th>Nombre</th>
+                <th>Programa</th>
+                <th>Tecnología</th>
+            </tr>
+
+            <tr>
+                <td>Tu Nombre</td>
+                <td>ADSO</td>
+                <td>Node.js</td>
+            </tr>
+        </table>
+
+        <h2>Formulario de contacto</h2>
+
+        <form>
+            <input type="text" placeholder="Ingrese su nombre">
+
+            <input type="email" placeholder="Ingrese su correo">
+
+            <button type="submit">
+                Enviar
+            </button>
+        </form>
+
+        <h2>Información dinámica</h2>
+
+        <p id="fecha"></p>
+
+    </div>
+
+    <footer>
+        Aplicación desplegada en la nube - 2026
+    </footer>
+
+    <script>
+        function actualizarHora(){
+            const fecha = new Date();
+
+            document.getElementById("fecha")
+            .innerHTML =
+            "Fecha y hora actual: " +
+            fecha.toLocaleString();
+        }
+
+        actualizarHora();
+
+        setInterval(actualizarHora,1000);
+    </script>
+
+</body>
+</html>
